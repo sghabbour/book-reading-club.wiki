@@ -1,6 +1,6 @@
 Welcome to The Reading Nook's wiki!
 
-## GitHub-ready MVP backlog
+## MVP backlog
 
 ### Epic: App foundation and accounts
 
