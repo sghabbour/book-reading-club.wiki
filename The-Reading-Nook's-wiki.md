@@ -1,8 +1,6 @@
-Welcome to the book-reading-club wiki!
+Welcome to The Reading Nook's wiki!
 
 ## GitHub-ready MVP backlog
-
-Create one GitHub issue per story. Keep each issue small enough to implement and review in one pull request.
 
 ### Epic: App foundation and accounts
 
